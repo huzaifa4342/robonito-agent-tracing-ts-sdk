@@ -1,0 +1,26 @@
+{
+  "name": "robonito-agent-tracing-sdk",
+  "version": "0.1.1",
+  "description": "This library is designed to trace and log the execution of agents, including their tool usage, LLM calls, and memory operations.",
+  "license": "ISC",
+  "author": "Mohd Huzaifa",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "start": "dist/index.js"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.5.2",
+    "jest": "^30.1.3",
+    "ts-jest": "^29.4.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2"
+  }
+}

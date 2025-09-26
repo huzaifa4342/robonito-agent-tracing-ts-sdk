@@ -1,0 +1,6 @@
+.env
+node_modules
+tests
+*.log
+jest.config.js
+tsconfig.json
